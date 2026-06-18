@@ -1,0 +1,21 @@
+Apply complete! Resources: 9 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+budget_name = "terraform-20260618022526196500000001"
+estimated_charges_alarm_name = "finapi-estimated-charges"
+http_5xx_alarm_name = "finapi-http-5xx"
+latency_alarm_name = "finapi-latency"
+log_group_name = {
+  "arn" = "arn:aws:logs:us-east-2:121218949493:log-group:/finapi/dev"
+  "id" = "/finapi/dev"
+  "kms_key_id" = ""
+  "log_group_class" = "STANDARD"
+  "name" = "/finapi/dev"
+  "name_prefix" = ""
+  "retention_in_days" = 14
+  "skip_destroy" = false
+  "tags" = tomap(null) /* of string */
+  "tags_all" = tomap({})
+}
+sns_topic_arn = "arn:aws:sns:us-east-2:121218949493:finapi-alerts"
